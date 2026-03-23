@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pat Barlow</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            background: #000;
+            color: #fff;
+            font-family: "SF Mono", "Fira Mono", "Fira Code", "Cascadia Code", "Consolas", monospace;
+            font-size: 14px;
+            line-height: 1.6;
+            min-height: 100vh;
+            padding: 48px;
+        }
+
+        header {
+            margin-bottom: 48px;
+            color: #666;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        li {
+            margin-bottom: 24px;
+        }
+
+        .item-name {
+            font-size: 14px;
+            font-weight: 600;
+            color: #fff;
+            letter-spacing: -0.01em;
+        }
+
+        .item-desc {
+            font-size: 13px;
+            color: #555;
+            margin-top: 2px;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        a .item-name {
+            border-bottom: 1px solid #333;
+            display: inline;
+            transition: border-color 0.15s;
+        }
+
+        a:hover .item-name {
+            border-color: #fff;
+        }
+
+        .muted {
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <header>patbarlow.com</header>
+    <ul>
+        <li>
+            <a href="https://nintaisolitaire.com/"><div class="item-name">nintai solitaire</div></a>
+            <div class="item-desc">minimal solitaire for iphone</div>
+        </li>
+        <li>
+            <a href="https://github.com/patbarlow/all-aboard/releases/latest/download/All.Aboard.dmg"><div class="item-name">all aboard</div></a>
+            <div class="item-desc">sydney train departures in your menu bar</div>
+        </li>
+    </ul>
+</body>
+</html>
